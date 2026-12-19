@@ -1,0 +1,19 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Large Datasets, Videos, Outputs & Model Weights
+datasets/
+videos/
+outputs/
+runs/
+*.pt
+*.onnx
+*.engine
